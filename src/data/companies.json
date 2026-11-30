@@ -1,0 +1,211 @@
+[
+  {
+    "id": "quickest-cargo-qcargo",
+    "monogram": "../../public/logo/QCargo.png",
+    "vist": "https://www.qcargo.com/",
+    "name": {
+      "en": "Quickest Cargo (QCargo)",
+      "ar": "قسومة إخوان – كويكست كارغو"
+    },
+    "category": {
+      "en": "Freight forwarding",
+      "ar": "الشحن واللوجستيات"
+    },
+    "description": {
+      "en": "Dedicated to revitalizing Syrian commerce with integrated freight forwarding and a 70% share of the full market. A critical bridge reconnecting regional and international partners with Syrian businesses, through secure, efficient end-to-end supply chain management.",
+      "ar": "مكرّسة لإحياء التجارة السورية عبر خدمات شحن متكاملة وبحصة 70% من السوق. جسر حيوي يربط الشركاء الإقليميين والدوليين بالأعمال السورية من خلال إدارة آمنة وكفؤة لسلسلة التوريد من الألف إلى الياء."
+    },
+    "tags": {
+      "en": [
+        "Sea",
+        "Air",
+        "Land",
+        "Customs"
+      ],
+      "ar": [
+        "بحري",
+        "جوي",
+        "بري",
+        "تخليص"
+      ]
+    }
+  },
+  {
+    "id": "gsh-cargo",
+    "monogram": "../../public/logo/GSH.png",
+    "vist": "https://www.gshcargo.com/",
+    "name": {
+      "en": "GSH Cargo",
+      "ar": "جي إس إتش للشحن"
+    },
+    "category": {
+      "en": "Worldwide logistics",
+      "ar": "الخدمات اللوجستية العالمية"
+    },
+    "description": {
+      "en": "Expands the group’s global footprint with expert transportation, shipping, and customs clearance in key trade hubs, streamlining complex international trade procedures for seamless, compliant movement of goods.",
+      "ar": "توسّع حضور المجموعة عالمياً بخدمات النقل والشحن والتخليص الجمركي في مراكز التجارة الرئيسية، وتبسّط الإجراءات التجارية الدولية لضمان حركة سلسة ومتوافقة للبضائع."
+    },
+    "tags": {
+      "en": [
+        "China: sea, air, warehousing",
+        "UAE: sea, air, land, warehousing",
+        "Lebanon: air, land, warehousing"
+      ],
+      "ar": [
+        "الصين: بحري، جوي، تخزين",
+        "الإمارات: بحري، جوي، بري، تخزين",
+        "لبنان: جوي، بري، تخزين"
+      ]
+    }
+  },
+  {
+    "id": "crystal-services-and-logistics",
+    "monogram": "../../public/logo/Crystal.png",
+    "vist": "https://crystal-cargo.com/en",
+    "name": {
+      "en": "Crystal Services and Logistics",
+      "ar": "كريستال للخدمات واللوجستيات"
+    },
+    "category": {
+      "en": "Integrated services",
+      "ar": "الخدمات المتكاملة"
+    },
+    "description": {
+      "en": "One of the few companies in Syria offering full, multiple services for diplomatic missions, organizations, investors and expats. The group’s integrated services hub, with a single point of contact for complex local challenges, ensuring compliance and efficiency across the supply chain.",
+      "ar": "من القلائل في سوريا المتخصصة بتقديم خدمات شاملة ومتعددة للبعثات الدبلوماسية والمنظمات والمستثمرين والمغتربين. مركز الخدمات المتكاملة للمجموعة، ونقطة اتصال واحدة للتحديات المحلية المعقدة، تضمن الامتثال والكفاءة عبر سلسلة التوريد."
+    },
+    "tags": {
+      "en": [
+        "Diplomatic missions",
+        "NGOs",
+        "Investors",
+        "Expats"
+      ],
+      "ar": [
+        "البعثات الدبلوماسية",
+        "المنظمات",
+        "المستثمرون",
+        "المغتربون"
+      ]
+    }
+  },
+  {
+    "id": "star-gate-travel-and-tourism",
+    "monogram": "../../public/logo/StarGate.png",
+    "vist": "https://www.stargate-tt.com/",
+    "name": {
+      "en": "Star Gate Travel and Tourism",
+      "ar": "ستار غيت للسفر والسياحة"
+    },
+    "category": {
+      "en": "Tourism",
+      "ar": "السياحة"
+    },
+    "description": {
+      "en": "With over 35 years of experience, Star Gate offers comprehensive, integrated tourism services and curates complete travel packages, including flight reservations and hotel accommodation, so every journey is organized and professionally managed.",
+      "ar": "بخبرة تتجاوز 35 عاماً، تقدّم ستار غيت خدمات سياحية متكاملة وتصمّم باقات سفر كاملة تشمل حجوزات الطيران والإقامة الفندقية، لتكون كل رحلة منظمة وتدار باحترافية."
+    },
+    "tags": {
+      "en": [
+        "35+ years",
+        "Flights",
+        "Hotels"
+      ],
+      "ar": [
+        "+35 عاماً",
+        "طيران",
+        "فنادق"
+      ]
+    }
+  },
+  {
+    "id": "lex-law-firm",
+    "monogram": "../../public/logo/lex.png",
+    "vist": "https://www.lexlawfirms.com/en",
+    "name": {
+      "en": "Lex Law Firm",
+      "ar": "ليكس للمحاماة"
+    },
+    "category": {
+      "en": "Legal services",
+      "ar": "الخدمات القانونية"
+    },
+    "description": {
+      "en": "With over 21 years of experience, Lex provides full-spectrum legal support: consulting, company and bank establishment, infrastructure legal studies, arbitration, and litigation, as a trusted legal partner across all fields of business.",
+      "ar": "بخبرة تفوق 21 عاماً، تقدّم ليكس دعماً قانونياً شاملاً يغطي الاستشارات وتأسيس الشركات والبنوك والدراسات القانونية للبنى التحتية والتحكيم والتقاضي، كشريك قانوني موثوق في جميع مجالات الأعمال."
+    },
+    "tags": {
+      "en": [
+        "21+ years",
+        "Arbitration",
+        "Litigation",
+        "Banking"
+      ],
+      "ar": [
+        "+21 عاماً",
+        "التحكيم",
+        "التقاضي",
+        "المصارف"
+      ]
+    }
+  },
+  {
+    "id": "he-express-he-x",
+    "monogram": "../../public/logo/hex.png",
+    "vist": "https://www.hex.com/",
+    "name": {
+      "en": "He. Express (He-X)",
+      "ar": "هي إكسبرس"
+    },
+    "category": {
+      "en": "Express courier",
+      "ar": "البريد السريع"
+    },
+    "description": {
+      "en": "Since 2016, He. Express has met the demand for rapid, dependable last-mile delivery, focusing on time-sensitive documents and parcels with a high-speed, secure, customer-oriented service.",
+      "ar": "منذ عام 2016 تلبّي هي إكسبرس الطلب على التوصيل السريع الموثوق للميل الأخير، وتركّز على المستندات والطرود العاجلة بخدمة عالية السرعة وآمنة وموجّهة للعميل."
+    },
+    "tags": {
+      "en": [
+        "Since 2016",
+        "Parcels",
+        "Documents"
+      ],
+      "ar": [
+        "منذ 2016",
+        "طرود",
+        "مستندات"
+      ]
+    }
+  },
+  {
+    "id": "golden-crystal-transport-gct",
+    "monogram": "../../public/logo/GCT.png",
+    "vist": "https://www.crystal-transport.com/",
+    "name": {
+      "en": "Golden Crystal Transport (GCT)",
+      "ar": "جولدن كريستال للنقل"
+    },
+    "category": {
+      "en": "Overland freight",
+      "ar": "الشحن البري"
+    },
+    "description": {
+      "en": "The group’s overland freight specialist, headquartered in Dubai. GCT connects key markets across the Middle East and the Arab Gulf through a reliable road network, offering tailored solutions with speed and reliability.",
+      "ar": "متخصصة المجموعة في الشحن البري، ومقرها دبي. تربط الأسواق الرئيسية في الشرق الأوسط والخليج العربي عبر شبكة نقل بري موثوقة، وتقدّم حلولاً مصمّمة بسرعة وموثوقية."
+    },
+    "tags": {
+      "en": [
+        "Dubai HQ",
+        "Middle East",
+        "Arab Gulf"
+      ],
+      "ar": [
+        "المقر: دبي",
+        "الشرق الأوسط",
+        "الخليج العربي"
+      ]
+    }
+  }
+]
